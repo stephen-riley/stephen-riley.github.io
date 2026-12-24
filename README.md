@@ -2,7 +2,7 @@
 
 ## Hypercube visualization
 
-Get a taste of the fourth dimension by watching a hypercube rotate in space.
+Get a taste of the fourth dimension by [watching a hypercube rotate in space](quick-hypercube-visualization-demo/).
 
 "Time is not the fourth dimension, for the sufficient reason that 'the fourth dimension' is a collection of three words without meaning."  -- Eric Temple Bell
 
